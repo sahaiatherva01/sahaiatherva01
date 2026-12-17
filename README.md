@@ -1,260 +1,116 @@
-&#x20;\<div align="center">
+<div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1a2332&height=180&section=header&text=Atherva%20Sahai&fontSize=44&fontColor=58A6FF&fontAlignY=40&desc=AI%2FML%20Engineer%20%C2%B7%20Applied%20Research&descSize=16&descColor=8b949e&descAlignY=62)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=CS+Undergraduate+%40+VIT+Bhopal;Building+%26+Researching+AI%2FML+Systems;Model+Training+%C2%B7+Deployment+%C2%B7+Applied+Research;Open+to+AI%2FML+Engineering+Internships)](https://git.io/typing-svg)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/atherva-sahai)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sahaiatherva2006@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=sahaiatherva01&label=Profile+Views&color=30363d&style=flat-square)](https://github.com/sahaiatherva01)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-238636?style=flat-square)
 
-
-
-\
-
-
-
-
-\</div>
+</div>
 
 ---
 
-## 01. Engineering Profile
+## About
 
-Computer Science undergraduate at **VIT Bhopal University**, focused on building applied Artificial Intelligence and Machine Learning systems.
+Computer Science undergraduate at VIT Bhopal building applied AI/ML systems end-to-end — from real-time perception pipelines (OpenCV, MediaPipe, PyTorch) to GenAI integration (Google Gemini API, RAG, agentic architectures). Focused on developing core ML engineering skills — model training, evaluation. Currently seeking **AI/ML Engineering and Research** internship opportunities.
 
-My work revolves around taking ideas beyond experimentation — developing perception pipelines, training and evaluating models, integrating intelligent systems, and building usable applications.
-
-I'm particularly interested in **Computer Vision, Machine Learning Engineering, Generative AI, Agentic AI, and Applied Research**.
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td valign="top" width="50%">
 
 **Currently**
-
 ```yaml
-role: CSE Undergraduate
-university: VIT Bhopal
-building: Applied AI/ML Systems
+role:        CSE Undergrad @ VIT Bhopal
+building:    Applied AI/ML systems
 researching: Machine Learning Systems
-exploring:
-  - Agentic AI
-  - RAG
-  - Multi-Agent Systems
-leadership: President, Bit By Bit Club
+exploring:   Agentic AI, RAG, multi-agent systems
+leading:     Bit By Bit Club (President)
 ```
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td valign="top" width="50%">
 
-**Technical Snapshot**
-
-```javascript
+**Snapshot**
+```js
 const atherva = {
-  location: "India",
-  degree: "B.Tech CSE",
-  cgpa: "8.01/10",
-  focus: [
-    "Computer Vision",
-    "Machine Learning",
-    "Generative AI",
-    "Applied Research"
-  ],
-  interests: [
-    "Intelligent Systems",
-    "Autonomous Agents"
-  ]
+  location:  "Bhopal, India",
+  education: "B.Tech CSE, VIT Bhopal",
+  cgpa:      "8.01 / 10.0",
+  focus:     ["Computer Vision", "Machine Learning"],
 };
 ```
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-## 02. Technical Ecosystem
+## Tech Stack
 
-\<div align="center">
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,flask,pytorch,github,vscode&theme=dark" />
+</div>
 
-**Languages & Development**
+<br/>
 
+<div align="center">
 
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
+</div>
 
+<br/>
 
-\
-
-
-**AI & Machine Learning**
-
-
-
-
-
-\
-
-
-**Generative AI & Backend**
-
-
-
-
-\
-
-
-\</div>
-
-| Category        | Technologies                       |
-| --------------- | ---------------------------------- |
-| Programming     | Python, Java, JavaScript, SQL      |
-| ML Frameworks   | PyTorch, TensorFlow                |
-| Computer Vision | OpenCV, MediaPipe, Pose Estimation |
-| Data Science    | NumPy, Pandas, Matplotlib          |
-| Generative AI   | Gemini API, LLMs, RAG, Agentic AI  |
-| Backend         | Flask, REST APIs                   |
-| Frontend        | HTML5, CSS3, JavaScript            |
-| Core CS         | DSA, OOP, DBMS, Computer Networks  |
+| Category | Stack |
+|---|---|
+| **Languages** | Java, Python, JavaScript, HTML5, CSS3, SQL |
+| **Frameworks & Libraries** | Flask, REST APIs |
+| **AI / ML** | PyTorch, TensorFlow, OpenCV, MediaPipe, Pandas, NumPy, Matplotlib |
+| **GenAI & LLMs** | Google Gemini API, Agentic AI, Multi-Agent Systems, Retrieval-Augmented Generation (RAG) |
+| **Tools** | Git, GitHub, VS Code |
+| **Core Competencies** | Data Structures & Algorithms, Object-Oriented Programming, Full-Stack Development |
 
 ---
 
-## 03. Featured Engineering Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+## GitHub Stats
 
-### HomeGuard AI
-
-**Intelligent Surveillance & Activity Analysis**
-
-AI-powered surveillance and human activity analysis.
-
-- Loitering and fall detection.
-- Running and unknown-person detection.
-- Multi-person tracking.
-- Suspicious activity analysis.
-- Risk assessment system.
-
-`Python` `OpenCV` `YOLO` `DeepSORT` `Flask`
-
-\</td>
-\<td width="50%" valign="top">
-
-### Mudra Recognition Model
-
-**Computer Vision & Applied Research**
-
-Recognition of Sattriya classical dance hand gestures.
-
-- Hand landmark extraction.
-- MediaPipe-based perception.
-- 28 gesture classes.
-- Model evaluation and analysis.
-- Research-oriented experimentation.
-
-`Python` `OpenCV` `MediaPipe` `ML`
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### HIREMind
-
-**AI-Powered Recruitment Intelligence**
-
-An intelligent recruitment and candidate evaluation platform.
-
-- Resume screening and ATS evaluation.
-- Round-wise recruitment workflows.
-- Online assessments.
-- Interview evaluation.
-- Recruiter analytics.
-
-`Python` `Flask` `JavaScript` `AI APIs`
-
-\</td>
-\<td width="50%" valign="top">
-
-### ResearchMind
-
-**Autonomous AI Research Assistant**
-
-An intelligent research system designed to investigate and synthesize information.
-
-- Autonomous research planning.
-- Retrieval-Augmented Generation.
-- Evidence evaluation.
-- Contradiction detection.
-- Research report generation.
-
-`Python` `LLMs` `RAG` `Agentic AI`
-
-\</td>
-\</tr>
-\</table>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahaiatherva01&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sahaiatherva01&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="55%"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahaiatherva01&theme=tokyonight" alt="Profile Summary" width="95%"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahaiatherva01&theme=tokyonight" alt="Repos Per Language" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sahaiatherva01&theme=tokyonight" alt="Most Commit Language" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahaiatherva01&theme=tokyonight" alt="Stats" width="32%"/>
+</p>
 
 ---
 
-## 04. Research Interests
+<div align="center">
 
-| Research Area    | Focus                                            |
-| ---------------- | ------------------------------------------------ |
-| Computer Vision  | Human activity recognition, gesture recognition  |
-| Machine Learning | Model training, classification and evaluation    |
-| Agentic AI       | Autonomous research and multi-agent coordination |
-| RAG Systems      | Evidence retrieval and information synthesis     |
+### Let's Connect
 
----
+<a href="https://linkedin.com/in/atherva-sahai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sahaiatherva2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/sahaiatherva01" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-## 05. Leadership & Community
+</div>
 
-**Bit By Bit Club — VIT Bhopal University**
+<br/>
 
-`President | March 2026 – Present`
-
-- Leading club operations and technical initiatives.
-- Organizing coding competitions and hackathons.
-- Coordinating workshops and technical events.
-- Supporting student collaboration and mentorship.
-
----
-
-## 06. GitHub Analytics
-
-\<div align="center">
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=sahaiatherva01&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sahaiatherva01\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity"/>
-
-\<img width="49%" src="[https://streak-stats.demolab.com?user=sahaiatherva01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sahaiatherva01\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sahaiatherva01&theme=tokyonight&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sahaiatherva01\&theme=tokyonight\&utcOffset=5.5)" alt="Productive Time"/>
-
-\<img width="95%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahaiatherva01&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahaiatherva01\&theme=tokyonight)" alt="Profile Summary"/>
-
-\<img width="32%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahaiatherva01&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahaiatherva01\&theme=tokyonight)" alt="Languages"/>
-\<img width="32%" src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sahaiatherva01&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sahaiatherva01\&theme=tokyonight)" alt="Most Used Languages"/>
-\<img width="32%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahaiatherva01&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahaiatherva01\&theme=tokyonight)" alt="GitHub Stats"/>
-
-\</div>
-
----
-
-## 07. Contribution Activity
-
-\<div align="center">
-
-
-
-\</div>
-
----
-
-## 08. Let's Connect
-
-Interested in AI/ML Engineering, Applied Research, Computer Vision, Generative AI and meaningful engineering collaborations.
-
-\<div align="center">
-
-
-\
-
-
-**Build. Experiment. Research. Engineer.**
-
-
-
-\</div>
+![footer](https://capsule-render.vercel.app/api?type=rect&color=0:1a2332,100:0d1117&height=90&section=footer)
